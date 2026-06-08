@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>FELT | Learning Without Limits</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+    --primary:#6BFF3E;
+    --secondary:#3DDC84;
+    --dark:#050505;
+    --card:rgba(255,255,255,.05);
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Inter,sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#050505;
+    color:white;
+    overflow-x:hidden;
+}
+
+/* HERO */
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:0 8%;
+    gap:80px;
+    position:relative;
+}
+
+.hero::before{
+    content:"";
+    position:absolute;
+    width:700px;
+    height:700px;
+    background:radial-gradient(var(--primary),transparent 70%);
+    opacity:.15;
+    filter:blur(80px);
+}
+
+.hero-content{
+    flex:1;
+    z-index:2;
+}
+
+.hero-content h1{
+    font-size:5rem;
+    font-weight:800;
+    line-height:1;
+}
+
+.hero-content h1 span{
+    color:var(--primary);
+}
+
+.hero-content p{
+    margin:25px 0;
+    font-size:1.1rem;
+    color:#bfbfbf;
+    max-width:600px;
+}
+
+.buttons{
+    display:flex;
+    gap:15px;
+}
+
+.btn{
+    padding:15px 30px;
+    border-radius:50px;
+    text-decoration:none;
+    font-weight:600;
+    transition:.3s;
+}
+
+.btn-primary{
+    background:var(--primary);
+    color:black;
+}
+
+.btn-secondary{
+    border:1px solid rgba(255,255,255,.15);
+    color:white;
+}
+
+.btn:hover{
+    transform:translateY(-4px);
+}
+
+.hero-image{
+    flex:1;
+    display:flex;
+    justify-content:center;
+    z-index:2;
+}
+
+.hero-image img{
+    width:100%;
+    max-width:700px;
+    border-radius:30px;
+    box-shadow:0 0 50px rgba(107,255,62,.25);
+}
+
+/* STATS */
+
+.stats{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    padding:80px 8%;
+    flex-wrap:wrap;
+}
+
+.stat{
+    width:250px;
+    text-align:center;
+    padding:35px;
+    border-radius:25px;
+    backdrop-filter:blur(20px);
+    background:var(--card);
+    border:1px solid rgba(255,255,255,.08);
+}
+
+.stat h2{
+    font-size:3rem;
+    color:var(--primary);
+}
+
+/* FEATURES */
+
+.section{
+    padding:100px 8%;
+}
+
+.section-title{
+    text-align:center;
+    font-size:3rem;
+    margin-bottom:60px;
+}
+
+.section-title span{
+    color:var(--primary);
+}
+
+.features{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.feature{
+    background:var(--card);
+    padding:30px;
+    border-radius:25px;
+    backdrop-filter:blur(15px);
+    border:1px solid rgba(255,255,255,.08);
+    transition:.3s;
+}
+
+.feature:hover{
+    transform:translateY(-8px);
+}
+
+.feature h3{
+    margin-bottom:15px;
+    color:var(--primary);
+}
+
+/* VALIDATION */
+
+.validation{
+    text-align:center;
+    max-width:900px;
+    margin:auto;
+}
+
+.validation p{
+    color:#cfcfcf;
+    line-height:1.8;
+}
+
+/* CTA */
+
+.cta{
+    margin:100px 8%;
+    padding:80px;
+    text-align:center;
+    border-radius:40px;
+    background:linear-gradient(
+        135deg,
+        rgba(107,255,62,.15),
+        rgba(61,220,132,.05)
+    );
+}
+
+.cta h2{
+    font-size:3rem;
+    margin-bottom:20px;
+}
+
+.cta p{
+    color:#cfcfcf;
+    margin-bottom:30px;
+}
+
+/* FOOTER */
+
+footer{
+    text-align:center;
+    padding:40px;
+    color:#8f8f8f;
+}
+
+@media(max-width:900px){
+
+.hero{
+    flex-direction:column;
+    text-align:center;
+    padding-top:50px;
+}
+
+.hero-content h1{
+    font-size:3.5rem;
+}
+
+.buttons{
+    justify-content:center;
+}
+}
+
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+
+<div class="hero-content">
+<h1>Learn Without <span>Limits</span></h1>
+
+<p>
+FELT is an inclusive learning platform that combines audio lessons,
+sign language videos, braille learning, and voice navigation to make
+education accessible for every student.
+</p>
+
+<div class="buttons">
+<a href="#features" class="btn btn-primary">Explore Features</a>
+<a href="#validation" class="btn btn-secondary">View Results</a>
+</div>
+</div>
+
+<div class="hero-image">
+<img src="prototype.png" alt="FELT Prototype">
+</div>
+
+</section>
+
+<section class="stats">
+
+<div class="stat">
+<h2>20</h2>
+<p>Prototype Testers</p>
+</div>
+
+<div class="stat">
+<h2>18</h2>
+<p>Positive Reviews</p>
+</div>
+
+<div class="stat">
+<h2>90%</h2>
+<p>User Approval</p>
+</div>
+
+</section>
+
+<section class="section" id="features">
+
+<h2 class="section-title">
+Why Choose <span>FELT?</span>
+</h2>
+
+<div class="features">
+
+<div class="feature">
+<h3>🎧 Audio Learning</h3>
+<p>High-quality audio lessons designed for visually impaired learners.</p>
+</div>
+
+<div class="feature">
+<h3>🤟 Sign Language</h3>
+<p>Interactive video lessons for hearing-impaired students.</p>
+</div>
+
+<div class="feature">
+<h3>⠿ Braille Learning</h3>
+<p>Engaging braille education and literacy activities.</p>
+</div>
+
+<div class="feature">
+<h3>🎤 Voice Navigation</h3>
+<p>Hands-free control and screen reader compatibility.</p>
+</div>
+
+<div class="feature">
+<h3>📈 Progress Tracking</h3>
+<p>Monitor learning milestones and achievements.</p>
+</div>
+
+<div class="feature">
+<h3>♿ Accessibility First</h3>
+<p>Designed specifically for inclusive education.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="section validation" id="validation">
+
+<h2 class="section-title">
+Validated by <span>Real Users</span>
+</h2>
+
+<p>
+Our prototype was tested by 20 participants. 18 out of 20 users
+agreed that FELT's design was intuitive, accessible, and easy to use.
+Users especially appreciated the audio learning modules, sign language
+lessons, and voice navigation features.
+</p>
+
+</section>
+
+<section class="cta">
+
+<h2>The Future of Inclusive Learning</h2>
+
+<p>
+Empowering students with disabilities through accessible technology.
+</p>
+
+<a href="#" class="btn btn-primary">
+Join FELT
+</a>
+
+</section>
+
+<footer>
+© 2026 FELT — Learning Without Limits
+</footer>
+
+</body>
+</html>
